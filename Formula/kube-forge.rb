@@ -1,8 +1,8 @@
 class KubeForge < Formula
   desc "Lightweight Kubernetes certification simulator (CKA, CKAD, CKS, KCNA, KCSA)"
   homepage "https://github.com/WhoisMonesh/kube-forge"
-  url "https://github.com/WhoisMonesh/kube-forge/archive/refs/tags/v0.3.1.tar.gz"
-  sha256 "49e20561dda334977088b83a6799731c817d19f72b1ac710bce1ac2cf7bedbeb"
+  url "https://github.com/WhoisMonesh/kube-forge/archive/refs/tags/v0.3.2.tar.gz"
+  sha256 "9955614ef55593206fa6c287f2ee40a421bc5c851754dae49e84174d0f56a09f"
   license "Apache-2.0"
 
   depends_on "python@3"
