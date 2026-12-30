@@ -1,8 +1,8 @@
 class KubeForge < Formula
-  desc "Lightweight Kubernetes certification simulator (CKA, CKAD, CKS, KCNA, KCSA)"
+  desc "Lightweight Kubernetes certification simulator (CKA, CKAD, CKS, KCNA, KCSA, Capstone SEV-1 — 243 tasks)"
   homepage "https://github.com/WhoisMonesh/kube-forge"
-  url "https://github.com/WhoisMonesh/kube-forge/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "0358a84a48ac6af8b9df8f137deb733404a82d80c08ca3196350df3e12fa8954"
+  url "https://github.com/WhoisMonesh/kube-forge/archive/refs/tags/v0.7.1.tar.gz"
+  sha256 "16c20d3fbc339a75a63d12493c22a67bdaa63bf7c30ef23e1d1352274209f9be"
   license "Apache-2.0"
 
   depends_on "python@3"
@@ -19,13 +19,16 @@ class KubeForge < Formula
 
   def caveats
     <<~EOS
-      Full hands-on CKA/CKAD/CKS labs require Docker or OrbStack:
+      Full hands-on CKA/CKAD/CKS/Capstone labs require Docker, OrbStack, or Apple container:
         brew install --cask orbstack
 
       Quick start:
         kube-forge doctor
         kube-forge up
         open http://localhost:8090
+
+      Zero-install browser mode (WASM + Tabernetes):
+        https://whoismonesh.github.io/kube-forge/
     EOS
   end
 
